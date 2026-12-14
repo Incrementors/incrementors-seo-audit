@@ -1,4 +1,4 @@
-# SEO Fact Check by Incrementors
+# SEO Audit & Fact Check by Incrementors
 
 SEO audits that check the evidence instead of running a generic checklist. Built from the methods an
 SEO agency uses with real clients, packaged as four skills:
@@ -29,7 +29,7 @@ server, no extra software to install, and no account to create.
 
 ## Install
 
-To add it, open **Directory** in Claude, search for **SEO Fact Check**, and select **Add**. It works in Claude chat, Cowork and Claude Code.
+To add it, open **Directory** in Claude, search for **SEO Audit & Fact Check**, and select **Add**. It works in Claude chat, Cowork and Claude Code.
 
 ## Example prompts
 
