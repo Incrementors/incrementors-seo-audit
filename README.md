@@ -41,6 +41,8 @@ To add it, open **Directory** in Claude, search for **SEO Audit & Fact Check**, 
 
 ## What the plugin reads, sends and stores
 
+Privacy policy: https://www.incrementors.com/privacy-policy/
+
 - **Reads public web pages** (the site, competitors, directories, forums, news) using the tools in
   your Claude session: web search, web fetch, a browser tool, or a crawling connector you have
   connected.

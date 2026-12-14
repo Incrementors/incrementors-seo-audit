@@ -31,7 +31,7 @@ These rules make answers useful to customers, clear in search results, and reada
 - Put a CTA on at most 3 answers, or 1 in 4 for sets over 12.
 - **Write the CTA as its own final sentence**, so it reads naturally and removing it leaves the answer complete for the schema. Never render it as a separate call-out line, box, or bold banner. Keep it in the `cta` field of the content file, not in the answer text.
 - Make it specific to that answer's topic and route to the real contact path (phone, contact page, or "get a quote").
-- Example pattern: "If your profile is not showing up in Maps, our team can review it on a free call." / "Call [Brand] at [number] and we will walk you through it."
+- Example pattern: "If your profile is not showing up in Maps, our team can review it with you." / "Call [Brand] at [number] and we will walk you through it."
 
 ## Prohibitions
 - No em dashes. Rewrite with a comma, semicolon, or two sentences.

@@ -42,10 +42,16 @@ documents supplied (Word, Markdown, Google Docs), live pages available, the Sear
 range, the sitemap or URL list, and anything unavailable. State limits clearly and never imply that
 unavailable data was checked. For more than about 20 articles, agree a sample or batch with the user.
 
-If the user does not name the articles, pick the most recent by publish date (datePublished, not
-sitemap lastmod) and list the choice. For fewer than 10 articles, limit Steps 9, 10 and 13 to those
+If the user does not name the articles, pick the 5 most recent by publish date (from the blog listing,
+the feed or datePublished, not sitemap lastmod), list the choice and offer to audit more. For fewer than 10 articles, limit Steps 9, 10 and 13 to those
 articles and their closest related pages, say so, and do not call a page orphaned without a
 sitemap-wide crawl.
+
+If the user asks for one thing only (for example a fact-check of a draft, an E-E-A-T review, or a
+cannibalization or gap analysis), run Step 1 and only the steps that serve that request, use the
+matching report sections, and say in one line what was not run. For cannibalization or gap
+analysis naming no articles, skip the 5-article default: screen the whole section, then read the
+overlapping pages fully.
 
 ## Step 2: Source versus published (when drafts exist)
 

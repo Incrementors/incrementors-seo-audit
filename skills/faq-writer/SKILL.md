@@ -45,7 +45,10 @@ claims on it that conflict with your sources.
 Collect the questions people actually ask from **two different kinds of source** (People Also Ask and
 AlsoAsked count as one kind, because they share data), and note the date of each. If only one is
 reachable, say so and ask the user for real customer questions before writing.
-1. **People Also Ask:** from a SERP data connector the user has connected and approved. Never fetch or
+If they have none, continue with what is reachable and say in the delivery note that the questions come
+from one kind of source.
+1. **People Also Ask:** from a SERP data connector the user has connected and approved, or a
+   screenshot or pasted list the user provides. Never fetch or
    parse google.com result pages yourself (scraper, curl or browser automation). Before any paid or
    quota-limited lookup, name the tool and number of calls and wait for a yes, unless the user already
    approved a budget.
@@ -56,6 +59,8 @@ reachable, say so and ask the user for real customer questions before writing.
    searches.
 4. **The business's own material:** questions customers already ask in its reviews, contact forms or
    support pages, if the user provides them.
+5. **Public questions:** forum, Reddit or Quora threads and competitor FAQ pages found by web search,
+   where they load normally. Record each URL.
 
 Never present questions you made up as research. You may reword a researched question for clarity, date
 or fit if the intent is unchanged. For each item keep a `src` note (source, date, original wording);
@@ -69,9 +74,9 @@ were unavailable.
 ## Step 2: Check the facts
 
 Before answering questions about rules, tax, limits, specifications, or how a platform or search
-engine behaves, verify the facts (platform behaviour in the vendor's own documentation) from
-authoritative sources (government sites, regulators, standards bodies, reputable industry
-pages). Never invent a number or a rule. Keep a short source list.
+engine behaves, verify the facts from authoritative
+sources (government sites, regulators, standards bodies, reputable industry pages; for platform
+behaviour, the vendor's own documentation). Never invent a number or a rule. Keep a short source list.
 
 **Cost questions:** open the publisher's own report, prefer data under 24 months old, quote only
 directly measured figures and name the subgroup, giving publisher, sample size and date; or describe
@@ -122,6 +127,9 @@ Give the user the files, with a one-line note: place the JSON-LD in a
 `<script type="application/ld+json">` tag on the same page as the visible FAQs, and keep the schema
 text matching the visible answers.
 
+For health, legal, finance or insurance topics, tell the user to have a qualified person review the
+answers before publishing.
+
 ## Step 5: Reviewer edits
 
 1. Edit the content file, then rebuild all deliverables from it.
@@ -131,7 +139,8 @@ text matching the visible answers.
 ## Quality checklist
 
 - [ ] Primary keyword plus up to 2-3 sub-topics selected and stated; question count agreed
-- [ ] Existing page FAQs checked; questions from two different kinds of source, with dates noted
+- [ ] Existing page FAQs checked; questions from two kinds of source where reachable (otherwise say only one
+      was), with dates noted
 - [ ] Rules, facts and cost figures verified, with a source list
 - [ ] Every answer 2-5 sentences, 50-120 words, with a first sentence of 25 words or fewer
 - [ ] Acronyms and jargon defined; international context added; locale correct

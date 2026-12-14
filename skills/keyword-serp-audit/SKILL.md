@@ -1,13 +1,14 @@
 ---
 name: keyword-serp-audit
 description: >
-  Audit how one target page performs in Google for one keyword, with local SEO depth: page-1 results
-  and SERP features, the page's position, a same-page-type competitor comparison, the local pack and
-  competitors' Google Business Profiles, name/address/phone (NAP) consistency, directory listings,
-  People Also Ask, forums, image and news results, using live data only. Quick mode gives where the
-  page stands and the top 5 fixes; full mode adds a URL register, trackers and a 30-day plan. Use when
-  the user gives a keyword and a URL and asks to audit or improve its Google ranking, asks why a page
-  or business is not ranking or not in the local pack, or wants SERP research, a Google Business Profile comparison or a local ranking audit for a keyword.
+  Audit how one target page performs in Google for one keyword, using live data only. Quick mode gives
+  page-1 results and SERP features, the page's position, a same-page-type competitor comparison,
+  findability and the top 5 fixes. Full mode adds the local pack and Google Business Profiles,
+  name/address/phone (NAP) consistency, People Also Ask, directory listings, forums, image and news
+  results, a URL register, trackers and a 30-day plan. Use when the user gives a keyword and a URL and
+  asks to audit or improve its Google ranking, asks why a page or business is not ranking or not in the
+  local pack, or wants SERP research, a Google Business Profile comparison or a local ranking audit for
+  a keyword.
 ---
 
 # Keyword SERP Audit
@@ -48,7 +49,7 @@ Quick mode needs 1 rank lookup. Ask again before exceeding the approved number o
   Google pages and for any sign-in wall, CAPTCHA or bot check (for example "Just a moment", "verify
   you are human", or a 403 or 429 challenge page), stop: do not try another tool or method, and record
   "not checked: blocked". Read the error page before deciding. Only for a timeout or technical error
-  may you try once with the other listed method, with basic proxy settings. If the blocked page is a competitor, use the next same-type result instead;
+  may you try once with one other method from the list above, with basic proxy settings. If the blocked page is a competitor, use the next same-type result instead;
 - put client names or private details into third-party tool metadata fields;
 - list or mention other properties in a Search Console account; query only the target site's.
 
@@ -109,8 +110,8 @@ location the user reports. With a rank tool, the tool's location setting is the 
    Check index status with URL Inspection if a tool allows it; otherwise write "not checked". A page
    with no internal links or no impressions is usually the first fix.
 4. **Search Console** (if available): query the keyword without a page filter, then with the target
-   page, over the last 90 days. List every page of the site that appears, plus 2-3 close variants of
-   the keyword. If a different page gets the impressions, report that as a finding. Filter to the target country if the tool allows it, and
+   page, over the last 90 days. Run the same queries for 2-3 close variants of the keyword, and list every
+   page of the site that appears. If a different page gets the impressions, report that as a finding. Filter to the target country if the tool allows it, and
    state the filter used.
 
 **Quick-mode output, in this order:**
@@ -131,8 +132,7 @@ If no Google position could be checked, say so in the first line, title the repo
 
 ## Full mode
 
-Run quick mode first, then these phases, with the same data rules. Google's local, forum, image and
-news results need screenshots from the user or a rank tool that supports those result types; if neither is
+Run quick mode first, then these phases, with the same data rules. Google's local, People Also Ask, forum, image and news results need screenshots from the user or a rank tool that supports those result types; if neither is
 available, record "Google [type] results: not checked: [reason]". Use a platform's own pages as
 labelled evidence only if they load without a sign-in or bot check. There is no substitute for Google
 image or local results.
@@ -162,6 +162,9 @@ Summarize the winning word-count range, shared section structure, pages winning 
 and the target's gap list.
 
 ### Phase 3: People Also Ask
+Without a rank tool or screenshot, write "Google People Also Ask: not checked" and label any questions
+taken from web search as such, never as People Also Ask.
+
 If the keyword has no People Also Ask box, use 4-6 related queries (cost, how long, how it works,
 "best X in [location]"). Record each question, the answer source and its format. If an answer does not
 load, record the question only. Assign each question to a page section, an FAQ (use the `faq-writer`
@@ -173,7 +176,7 @@ it in the curated top list. If a directory blocks the check, record "not checked
 manual check task for the user. Review top-listed profiles and the business's own profiles for outdated
 names or phones and missing service terms. Where the business is listed, find how the directory ranks
 (claimed profile, the site's own stated factors, paid placement, whether reviews count). Output a
-directory tracker: one row per listing with steps for its status, data errors first, a cross-platform
+directory tracker: one row per listing with its status and next step, data errors first, a cross-platform
 clean-up row and a recheck date.
 
 ### Phase 5: Forums and community
