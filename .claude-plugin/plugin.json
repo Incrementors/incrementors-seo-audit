@@ -2,7 +2,7 @@
   "name": "incrementors-seo-audit",
   "displayName": "SEO Fact Check by Incrementors",
   "version": "1.0.0",
-  "description": "Agency-grade SEO audits that check the evidence: fact-checks the claims that matter most in your articles, builds internal links from anchor text that already exists on your pages, audits one keyword in Google including the local pack, Google Business Profiles and NAP consistency, and writes researched customer FAQs with FAQPage schema.",
+  "description": "SEO audits that check the evidence: fact-checks the key claims in your articles, suggests internal links using anchor text already on your pages, audits how one page performs in Google for one keyword (with local pack, Google Business Profile and NAP checks for local businesses), and writes researched customer FAQs with FAQPage schema.",
   "author": {
     "name": "Incrementors",
     "url": "https://www.incrementors.com"

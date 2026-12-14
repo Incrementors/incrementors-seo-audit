@@ -8,7 +8,7 @@ These rules make answers useful to customers, clear in search results, and reada
 - Second person ("you", "your"). Active voice. Vary sentence length: mix short (5-9 words) with medium (15-25).
 
 ## Structure of a good answer
-- 2-5 sentences, roughly 50-120 words. Lead with a direct answer of 25 words or fewer, then support it.
+- 2-5 sentences, 50-120 words. Lead with a direct answer of 25 words or fewer, then support it.
 - **Self-contained**: the answer must fully resolve the question on its own, so a reader who lands on one answer, or sees it as a search snippet, gets the full answer. Do not rely on other answers for context.
 - Put the key term/keyword naturally in the first sentence.
 - One idea per answer; do not merge unrelated points.
@@ -18,14 +18,14 @@ These rules make answers useful to customers, clear in search results, and reada
 - **Define industry jargon** a global reader may not know: fees, systems, classifications, document names. One short clause is enough.
 - **Add geography context**: name what a place is and why it matters ("Sacramento, the state capital of California"; "the Greater Toronto Area (GTA), Canada's largest metro region"). Do not assume the reader knows local hubs.
 - **Bridge local systems to what the reader knows**: e.g. "a ZIP code, the US version of a postal code"; "a sales tax ID, similar to a VAT number in Europe."
-- **Explain local rules in one plain lead sentence** before the detail (tax, driver hours, permits, licensing).
+- **Explain local rules in one plain lead sentence** before the detail (tax, consumer rules, permits, licensing).
 - **Use globally neutral examples** where natural ("a customer ordering from another country", "a business with offices in two cities").
 - Prefer plain words over regional shorthand; if shorthand is used, expand it once.
 
 ## Accuracy
 - Verify locale-specific facts (regulation, tax, limits, standard sizes) from authoritative sources before writing. Never invent a rule or a number.
-- Do not fabricate company specifics: fleet size, prices, on-time rates, certifications, customer names, reviews. If a number is not confirmed, speak generally and route to a quote or contact.
-- Industry-wide facts (how a fee works, how two modes differ) are fine to state plainly when accurate.
+- Do not fabricate company specifics: prices, response times, certifications, customer names, reviews. If a number is not confirmed, speak generally and route to a quote or contact.
+- Industry-wide facts (how a fee works, how two service options differ) are fine to state plainly when accurate.
 
 ## CTAs (calls to action)
 - Put a CTA on at most 3 answers, or 1 in 4 for sets over 12.
