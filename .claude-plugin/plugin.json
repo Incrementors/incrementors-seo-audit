@@ -1,0 +1,28 @@
+{
+  "name": "incrementors-seo-audit",
+  "displayName": "SEO Fact Check by Incrementors",
+  "version": "1.0.0",
+  "description": "Agency-grade SEO audits that check the evidence: fact-checks the claims that matter most in your articles, builds internal links from anchor text that already exists on your pages, audits one keyword in Google including the local pack, Google Business Profiles and NAP consistency, and writes researched customer FAQs with FAQPage schema.",
+  "author": {
+    "name": "Incrementors",
+    "url": "https://www.incrementors.com"
+  },
+  "homepage": "https://www.incrementors.com",
+  "repository": "https://github.com/Incrementors/incrementors-seo-audit",
+  "documentationUrl": "https://github.com/Incrementors/incrementors-seo-audit#readme",
+  "supportUrl": "https://github.com/Incrementors/incrementors-seo-audit/issues",
+  "privacyPolicyUrl": "https://www.incrementors.com/privacy-policy/",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "content-audit",
+    "fact-check",
+    "e-e-a-t",
+    "internal-linking",
+    "local-seo",
+    "google-business-profile",
+    "serp",
+    "faq-schema"
+  ]
+}
